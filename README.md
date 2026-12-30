@@ -51,7 +51,7 @@ is not imported or required by production code.
 ## Requirements
 
 - PHP 8.4+
-- Aura CMS 2.x
+- Aura CMS 1.x
 - Laravel 12 or 13
 - Livewire 4
 - PHP XMLWriter extension
